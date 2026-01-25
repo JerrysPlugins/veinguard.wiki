@@ -40,11 +40,39 @@ Proper configuration ensures accurate tracking, alerts, and reporting of suspici
 
 ## Tracked Blocks
 
-Defines which blocks are tracked and their alert thresholds.
+VeinGuard tracks specific blocks and triggers alerts when a player breaks more than a set amount within the configured time window.
 
-| Format | Description |
-|--------|-------------|
-| `MATERIAL:AMOUNT:"Pretty Name"` | `MATERIAL` must be a valid Bukkit material. `AMOUNT` is the number of times the block can be broken in the configured time window before alerting staff. `Pretty Name` is used in alerts and reports for readability. |
+### Config Option
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `tracked-blocks` | List of blocks VeinGuard monitors. Staff are alerted when a player breaks more than the configured amount within the time window. | Predefined list of ores, ancient debris, spawners, and raw metal blocks (see example below) |
+
+---
+
+### Value Format
+
+| Field | Description | Example |
+|-------|-------------|---------|
+| `MATERIAL` | Bukkit material name of the block to track. Must match exactly. | `DIAMOND_ORE` |
+| `AMOUNT` | Maximum number of blocks that can be broken within the configured time window before triggering an alert. | `15` |
+| `Pretty Name` | Friendly name shown in staff alerts and reports for readability. | `"Diamond Ore"` |
+
+### How to Add Entries
+
+Each entry in `tracked-blocks` follows this **placeholder format**:
+
+| Config Entry | Description |
+|-------------|-------------|
+| `MATERIAL:AMOUNT:"Pretty Name"` | Replace `MATERIAL` with a valid Bukkit material name, `AMOUNT` with the number of blocks that triggers an alert, and `"Pretty Name"` with the friendly name shown in alerts and reports. |
+
+**Example Entry:**
+
+```yaml
+tracked-blocks:
+  - DIAMOND_ORE:15:"Diamond Ore"
+  - EMERALD_ORE:5:"Emerald Ore"
+```
 
 ---
 
