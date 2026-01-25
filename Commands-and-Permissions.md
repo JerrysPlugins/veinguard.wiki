@@ -148,3 +148,27 @@ Reloads VeinGuard and all associated configuration files without requiring a ful
 ---
 
 *Last updated for VeinGuard 1.1.2+*
+
+## Permission Overview
+
+The table below reflects VeinGuard’s actual permission structure as defined in the plugin configuration.  
+Regular players do not have access to any VeinGuard functionality unless permissions are explicitly granted.
+
+| Permission Node                          | Description                                                         | Admin | Moderator | Player |
+|------------------------------------------|---------------------------------------------------------------------|:-----:|:---------:|:------:|
+| `veinguard.admin`                        | Full administrative access to VeinGuard                             | ✔     | ❌        | ❌     |
+| `veinguard.mod`                          | Grants limited moderation permissions                               | ❌     | ✔         | ❌     |
+| `veinguard.notify`                       | Receive in-game block break alerts                                  | ✔     | ✔         | ❌     |
+| `veinguard.bypass`                       | Exempt from block-break tracking                                    | ✔     | ✔         | ❌     |
+| `veinguard.update`                       | Receive plugin update notifications                                 | ✔     | ❌        | ❌     |
+| `veinguard.command`                      | Access to base `/veinguard` command                                 | ✔     | ✔         | ❌     |
+| `veinguard.command.help`                 | Access to `/veinguard help`                                         | ✔     | ✔         | ❌     |
+| `veinguard.command.check`                | View player block-break reports                                     | ✔     | ✔         | ❌     |
+| `veinguard.command.msg`                  | Send formatted messages via VeinGuard                               | ✔     | ❌        | ❌     |
+| `veinguard.command.mute`                 | Globally mute alerts from a player                                  | ✔     | ❌        | ❌     |
+| `veinguard.command.unmute`               | Remove a global alert mute                                          | ✔     | ❌        | ❌     |
+| `veinguard.command.toggle-alerts`        | Toggle alerts for yourself                                          | ✔     | ✔         | ❌     |
+| `veinguard.command.toggle-alerts.others` | Toggle alerts for other staff members                               | ✔     | ❌        | ❌     |
+| `veinguard.command.reset`                | Reset block-break history for a player                              | ✔     | ❌        | ❌     |
+| `veinguard.command.resetall`             | Reset block-break history for all players                           | ✔     | ❌        | ❌     |
+| `veinguard.command.reload`               | Reload VeinGuard configuration files                                | ✔     | ❌        | ❌     |
