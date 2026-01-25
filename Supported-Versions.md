@@ -1,15 +1,20 @@
 # Supported Versions
-Currently, VeinGuard only supports Minecraft Spigot and Paper on 1.21+.
-A future release will allow VeinGuard to be backwards compatible with previous Minecraft
-versions, but how many previous versions that will be supported has not yet
-been determined. Check out the supported versions table below to see if this
-plugin will work on your server.
+
+VeinGuard is designed to work with **Minecraft Spigot and Paper servers**.  
+Currently, the plugin fully supports **Minecraft 1.21 and newer**.
+
+Future releases may include backwards compatibility for older Minecraft versions, but the number of versions supported has not yet been determined.
+
+Check the table below to see whether VeinGuard is compatible with your server version.
+
+---
 
 ## Compatibility
+
 | Minecraft Version | Paper | Spigot |
-|-------------------|-------|---------|
-| 1.17.x            | ❌    | ❌      |
-| 1.18.x            | ❌    | ❌      |
-| 1.19.x            | ❌    | ❌      |
-| 1.20.x            | ❌    | ❌      |
-| 1.21.x            | ✔️    | ✔️      |
+|------------------|:-----:|:------:|
+| 1.17.x            | ❌    | ❌     |
+| 1.18.x            | ❌    | ❌     |
+| 1.19.x            | ❌    | ❌     |
+| 1.20.x            | ❌    | ❌     |
+| 1.21.x            | ✔️    | ✔️     |
