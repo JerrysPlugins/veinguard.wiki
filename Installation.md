@@ -11,7 +11,7 @@ Before installing VeinGuard, ensure the following:
 - Your server is running **Minecraft 1.21 or newer**.
 - You have **Spigot**, **Paper**, or **Bukkit** installed.
 - You have access to your server’s `plugins` folder and permission to restart the server.
-- Java 17+ is recommended for best performance and compatibility.
+- Java 21+ is recommended for best performance and compatibility.
 
 ---
 
