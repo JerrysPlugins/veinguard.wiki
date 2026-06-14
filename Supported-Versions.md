@@ -15,7 +15,8 @@ We focus our development and testing on the most modern and performant server so
 
 | Minecraft Version | Paper | Spigot | Purpur | Folia |
 | :--- | :---: | :---: | :---: | :---: |
-| **1.21.x +** | ✅ | ✅ | ✅ | ❌ |
+| **26.1.x +** | ✅ | ✅ | ✅ | ❌ |
+| **1.21.x** | ✅ | ✅ | ✅ | ❌ |
 | **1.20.x** | ✅ | ✅ | ⚠️ | ❌ |
 | **1.19.x** | ✅ | ✅ | ⚠️ | ❌ |
 | **1.18.x** | ✅ | ✅ | ⚠️ | ❌ |
@@ -29,7 +30,7 @@ We focus our development and testing on the most modern and performant server so
 VeinGuard is primarily built and tested on **Paper** (and its upstream, **Spigot**). We recommend using Paper for the best performance and compatibility with modern Minecraft versions.
 
 ### 🟣 Purpur
-Support for **Purpur** is officially confirmed for version **1.21 and newer**. While older versions of Purpur likely work (as it is a Paper fork), they have not undergone rigorous testing.
+Support for **Purpur** is officially confirmed for version **26.1 and newer**. While older versions of Purpur likely work (as it is a Paper fork), they have not undergone rigorous testing.
 
 ### 🔴 Folia
 There are currently **no plans** to support Folia. VeinGuard's architecture, particularly its real-time event tracking and database handling, is not currently optimized for Folia's multi-threaded region system.
